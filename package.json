@@ -70,5 +70,10 @@
 	"bugs": {
 		"url": "https://github.com/dev-protocol/template-repos-ts/issues"
 	},
-	"homepage": "https://github.com/dev-protocol/template-repos-ts#readme"
+	"homepage": "https://github.com/dev-protocol/template-repos-ts#readme",
+	"resolutions": {
+		"lodash": "4.18.1",
+		"underscore": "1.13.8",
+		"**/request/form-data": "2.5.6"
+	}
 }
